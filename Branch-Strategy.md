@@ -13,6 +13,8 @@
 
 - Feature/* branches | Bugfix/* branches | Hotfix/* branches
     - Should always Build
+    - Should always pass Lint
+    - Should always pass Unit tests
 
 - Release/* branches
     - Should always Build
