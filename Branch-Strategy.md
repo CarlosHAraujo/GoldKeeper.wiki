@@ -1,0 +1,24 @@
+- Master branch
+    - Blocked to commit without PR
+    - Should always Build
+    - Should always pass Lint
+    - Should always pass Unit tests
+    - Should always pass e2e tests
+
+- Develop branch
+    - Blocked to commit without PR for non-administrators
+    - Should always Build
+    - Should always pass Lint
+    - Should always pass Unit tests
+
+- Feature/* branches | Bugfix/* branches | Hotfix/* branches
+    - Should always Build
+
+- Release/* branches
+    - Should always Build
+    - Should always pass Lint
+    - Should always pass Unit tests
+    - Should always pass e2e tests
+
+
+
