@@ -22,5 +22,7 @@
     - Should always pass Unit tests
     - Should always pass e2e tests
 
+- Other branches
+    - Free
 
 
