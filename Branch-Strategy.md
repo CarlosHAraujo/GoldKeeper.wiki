@@ -1,3 +1,6 @@
+- All branches
+    - Commit message lint
+
 - Master branch
     - Blocked to commit without PR
     - Should always Build
