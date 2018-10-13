@@ -14,12 +14,12 @@
     - Should always pass Lint
     - Should always pass Unit tests
 
-- Feature/* branches | Bugfix/* branches | Hotfix/* branches
+- Feature/* branches | Bugfix/* branches
     - Should always Build
     - Should always pass Lint
     - Should always pass Unit tests
 
-- Release/* branches
+- Release/* branches | Hotfix/* branches
     - Should always Build
     - Should always pass Lint
     - Should always pass Unit tests
